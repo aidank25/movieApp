@@ -1,0 +1,25 @@
+services:
+
+  app:
+    image: php:8.2-apache
+    ports:
+      - "8080:80"
+    volumes: 
+      - ../app:/var/www/html
+    networks:
+      - app-network
+
+    build:
+      dockerfile: ./php/Dockerfile
+
+#  database:
+#    image: mysql:8.0
+ #   ports: "3306:3306"
+ #   environment:
+ #     MYSQL_ROOT_PASSWORD: canfield-secret-pw
+    # persist data
+#    volumes: mysql_data:/var/lib/mysql
+
+networks:
+  app-network:
+    driver: bridge
