@@ -1,0 +1,8 @@
+#this folder stores the mysql database data so data persists when the container is stopped and restarted
+#not all of this data can be tracked with git
+
+#ignore everything
+*
+#except for:
+!.gitignore
+!.dockerignore
