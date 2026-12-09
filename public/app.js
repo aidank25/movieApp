@@ -1,4 +1,6 @@
 const API_URL = "./api";
+
+
 async function loadMovies(){
     const response = await fetch(API_URL);
 
@@ -6,17 +8,10 @@ async function loadMovies(){
 
     const result = await response.json();
 
-    $("#movie-button").after(`<p>${result[0].title}</p>`);
+    const movies = {};
 
-    for (i in result){
-        const row = document.createElement('tr');
-        row.innerHTML =`
-            <td>${result[i].id}</td>
-            <td>${result[i].title}</td>
-            <td>${result[i].thumbs_up_count}</td>
-            <td></td>
-        `;
-        $("#tableBody").append(row);
+    for(i in result){
+        movies[i] = new Movie(result[i]);
+        $("#scroll-view").append(movies[i].createCard());
     }
-        
 }

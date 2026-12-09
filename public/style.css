@@ -1,0 +1,15 @@
+.card{
+  border-radius: 15px;
+  border-color: white;
+  border-width: 10px;
+  background-color: red;
+  width: 150px;
+  height: 280px;
+  overflow: clip;
+}
+.poster{
+  max-width: 100%;
+}
+.bottom{
+  background-color: blue;
+}
