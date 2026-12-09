@@ -12,6 +12,6 @@ async function loadMovies(){
 
     for(i in result){
         movies[i] = new Movie(result[i]);
-        $("#scroll-view").append(movies[i].createCard());
+        $("#movie-box").append(movies[i].createCard());
     }
 }
