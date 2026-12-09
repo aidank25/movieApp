@@ -5,9 +5,12 @@ header('Content-Type: application/json');
 $method = $_SERVER['REQUEST_METHOD'];
 
 switch ($method) {  
-//TODO: implement POST PUT DELETE
 case 'GET':  
 require '../../src/get.php';  
+break;
+
+case 'PUT':
+require '../../src/put.php';
 break;
 
 default:  

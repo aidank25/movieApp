@@ -20,9 +20,11 @@ class Movie{
             <img class="poster" src="${this.imageRef}">
             <p class="movie-title">${this.title}</p>
             <div class="card-bottom">
-                <button>up</button>
+
+                <button onClick=putVote(${this.id},"thumbs_up_count")>up</button>
                 <p>${this.upCount}</p>
-                <button>down</button>
+
+                <button onClick=putVote(${this.id},"thumbs_down_count")>down</button>
                 <p>${this.downCount}</p>
             </div>
         </div>
