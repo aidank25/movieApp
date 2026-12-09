@@ -1,7 +1,10 @@
 services:
 
   app:
-    image: php:8.2-apache
+    #image: php:8.2-apache
+    build:
+      context: .
+      dockerfile: ./php/Dockerfile
     ports:
       - "8080:80"
     volumes: 
@@ -10,8 +13,6 @@ services:
     networks:
       - app-network
 
-    build:
-      dockerfile: ./php/Dockerfile
 
   database:
     image: mysql:8.0
