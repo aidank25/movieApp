@@ -15,7 +15,7 @@ class Movie{
 
     createCard(){
         return `
-        <div class="item">
+        
         <div class="card">
             <img class="poster" src="${this.imageRef}">
             <p class="movie-title">${this.title}</p>
@@ -28,6 +28,6 @@ class Movie{
                 <p id=${"thumbs_down_count_" + this.id}>${this.downCount}</p>
             </div>
         </div>
-        </div>`
+        `
     }
 }

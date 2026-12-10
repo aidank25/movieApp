@@ -35,6 +35,8 @@ body{
     display:inline;
 }
 .card{
+  display:inline-block;
+  vertical-align: top;
   border-radius: 15px;
   border-color: white;
   border-width: 10px;
