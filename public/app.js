@@ -25,6 +25,10 @@ async function putVote(id,voteType){
             vote_type: voteType
         })
     });
-
+    htmlid = "#"+voteType+"_"+id;
+    old = $(htmlid).text();
+    console.log(old);
+    $(htmlid).text(parseInt(old) + 1);
+    console.log($(htmlid).text());
     console.log(response);
 }

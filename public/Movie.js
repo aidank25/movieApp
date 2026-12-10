@@ -22,10 +22,10 @@ class Movie{
             <div class="card-bottom">
 
                 <button onClick=putVote(${this.id},"thumbs_up_count")>up</button>
-                <p>${this.upCount}</p>
+                <p id=${"thumbs_up_count_" + this.id}>${this.upCount}</p>
 
                 <button onClick=putVote(${this.id},"thumbs_down_count")>down</button>
-                <p>${this.downCount}</p>
+                <p id=${"thumbs_down_count_" + this.id}>${this.downCount}</p>
             </div>
         </div>
         </div>`
