@@ -42,7 +42,7 @@ function fixTitleOverflow(){
 
         if(innerWidth > outerWidth){
             titleElement.classList.add("scrollable-title");
-            console.log(titleElement.firstChild.text());
+            console.log("'" + titleElement.firstChild.innerHTML + "'" + " made scrollable");
         }
     }
 
