@@ -30,6 +30,7 @@ async function ajaxPUT(data){
 }
 
 async function loadMovies(){
+    $("#movie-box").empty();
     //get movie data
     const result = await ajaxGET();
     //load movie data on to page
@@ -43,7 +44,7 @@ async function loadMovies(){
     fixTitleOverflow();
 }
 
-async function putVote(id,voteType){
+async function putVote(id, voteType){
     const data = JSON.stringify({
         id: id,
         vote_type: voteType
