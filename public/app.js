@@ -13,6 +13,21 @@ async function ajaxGET(){
         }
     });
 }
+async function ajaxPUT(data){
+    return $.ajax({
+        url: API_URL,
+        type: "PUT",
+        data: data,
+        success: function (response){
+            console.log("PUT Success");
+            console.log(response);
+        },
+        error: function (error){
+            console.log("fail");
+            console.log(`Error ${error}`);
+        }
+    });
+}
 
 async function loadMovies(){
     //get movie data
@@ -29,18 +44,13 @@ async function loadMovies(){
 }
 
 async function putVote(id,voteType){
-    const response = await fetch(API_URL, {
-        method: "PUT",
-        headers: {"Content-Type": "application/json"},
-        body: JSON.stringify({
-            id: id,
-            vote_type: voteType
-        })
+    const data = JSON.stringify({
+        id: id,
+        vote_type: voteType
     });
+    const response = await ajaxPUT(data);
+
     htmlid = "#"+voteType+"_"+id;
     old = $(htmlid).text();
-    console.log(old);
     $(htmlid).text(parseInt(old) + 1);
-    console.log($(htmlid).text());
-    console.log(response);
 }
