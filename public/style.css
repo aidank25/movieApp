@@ -4,6 +4,7 @@
     --secondary2: rgb(151, 151, 151);
     --accent: rgb(155, 112, 31);
     --card-width: 200px;
+    --vote-height-width: 40px;
 }
 body{
   padding: 25px;
@@ -53,8 +54,8 @@ h1{
   display:inline-block;
   vertical-align: top;
   border-radius: 15px;
-  border-color: white;
   border-width: 10px;
+  position: relative;
   background-color: var(--secondary2);
   width: var(--card-width);
   height: 380px;
@@ -70,7 +71,8 @@ h1{
     overflow: hidden;
     height: 20px;
     position:relative;
-    padding: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
 }
 .movie-title span {
   position: absolute;
@@ -83,16 +85,24 @@ h1{
 }
 
 .card-bottom{
+    height: var(--vote-height-width);
+    align-items: center;
     display: flex;
     flex-direction: row;
-    margin:5px;
-    align-items:center;
+    position: absolute;
+    bottom: 5px;
+    right: 15px;
 }
 .vote-button{
-  margin:5px;
+  margin: 2px;
+  height: var(--vote-height-width);
+  width: var(--vote-height-width);
   border-radius: 25px;
   background-color: transparent;
   border-style: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .vote-button:hover{
   background-color: hsla(1,0%,100%,0.4);

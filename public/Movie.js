@@ -14,7 +14,7 @@ class Movie{
     }
 
     createCard(){
-        let svg_height_width = 23;
+        let svg_height_width = 20;
 
         return `
         <div class="card">
