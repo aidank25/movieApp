@@ -14,6 +14,9 @@ async function loadMovies(){
         movies[i] = new Movie(result[i]);
         $("#movie-box").append(movies[i].createCard());
     }
+    
+    // make long movie titles scroll on hover
+    fixTitleOverflow();
 }
 
 async function putVote(id,voteType){
